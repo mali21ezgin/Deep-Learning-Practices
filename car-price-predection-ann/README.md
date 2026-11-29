@@ -131,7 +131,7 @@ Gerçek Fiyat Test RMSE: 284869.75
 | Model | Dizin | Test RMSE (Gerçek Fiyat) | Test MSE (Gerçek Fiyat) | Notlar |
 | :--- | :--- | :---: | :---: | :--- |
 | **PyTorch ANN (`ReLU` + Ayrı `StandardScaler`)** | `car-price-prediction/ann` | **284.869,75** | **81.150.771.200,00** | Son Eğitim Kaybı (Ölçekli MSE): `~0.081`, Test Ölçekli MSE: `0.2345` |
-| **Çoklu Lineer Regresyon** | `Machine-Learning-Practices/car-price-prediction` | 390.871,48 | 152.780.514.424,72 | Doğrusal hiperdüzlem temel modeli |
-| **Polinomal Regresyon (2. Derece)** | `Machine-Learning-Practices/car-price-prediction` | 480.538,71 | — | En İyi Derece: `2` |
+| **Çoklu Lineer Regresyon** | `Machine-Learning-Practices/car-price-prediction` |(Machine-Learning-Practices/car-price-prediction) 390.871,48 | 152.780.514.424,72 | Doğrusal hiperdüzlem temel modeli |
+| **Polinomal Regresyon (2. Derece)** | `Machine-Learning-Practices/car-price-prediction` |(Machine-Learning-Practices/car-price-prediction) 480.538,71 | — | En İyi Derece: `2` |
 
 **Sonuç:** PyTorch ANN modeli (`RMSE: 284.869,75`), araç özellikleri ve marka değişkenleri arasındaki doğrusal olmayan ilişkileri daha iyi yakalayarak hem Çoklu Lineer Regresyondan hem de 2. derece Polinomal Regresyondan daha düşük hata oranına ulaşmıştır.
