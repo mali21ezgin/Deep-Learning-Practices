@@ -62,7 +62,7 @@ Gerçek Fiyat Test RMSE: 284869.75
 
 | Model | Directory | Test RMSE (Real Price) | Test MSE (Real Price) | Notes |
 | :--- | :--- | :---: | :---: | :--- |
-| **PyTorch ANN (`ReLU` + Separate `StandardScaler`)** | `car-price-prediction/ann` | **284,869.75** | **81,150,771,200.00** | Final Train Loss (Scaled MSE): `~0.081`, Test Scaled MSE: `0.2345` |
+| **PyTorch ANN (`ReLU` + Separate `StandardScaler`)** | `car-price-prediction-ann` | **284,869.75** | **81,150,771,200.00** | Final Train Loss (Scaled MSE): `~0.081`, Test Scaled MSE: `0.2345` |
 | **Multiple Linear Regression** | [`Machine-Learning-Practices/car-price-prediction`](https://github.com/mali21ezgin/Machine-Learning-Practices/tree/main/car-price-prediction) | 390,871.48 | 152,780,514,424.72 | Linear hyperplane baseline |
 | **Polynomial Regression (Degree 2)** | [`Machine-Learning-Practices/car-price-prediction`](https://github.com/mali21ezgin/Machine-Learning-Practices/tree/main/car-price-prediction) | 480,538.71 | — | Best Degree: `2` |
 
@@ -128,7 +128,7 @@ Gerçek Fiyat Test RMSE: 284869.75
 
 | Model | Dizin | Test RMSE (Gerçek Fiyat) | Test MSE (Gerçek Fiyat) | Notlar |
 | :--- | :--- | :---: | :---: | :--- |
-| **PyTorch ANN (`ReLU` + Ayrı `StandardScaler`)** | `car-price-prediction/ann` | **284.869,75** | **81.150.771.200,00** | Son Eğitim Kaybı (Ölçekli MSE): `~0.081`, Test Ölçekli MSE: `0.2345` |
+| **PyTorch ANN (`ReLU` + Ayrı `StandardScaler`)** | `car-price-prediction-ann` | **284.869,75** | **81.150.771.200,00** | Son Eğitim Kaybı (Ölçekli MSE): `~0.081`, Test Ölçekli MSE: `0.2345` |
 | **Çoklu Lineer Regresyon** | [`Machine-Learning-Practices/car-price-prediction`](https://github.com/mali21ezgin/Machine-Learning-Practices/tree/main/car-price-prediction) | 390.871,48 | 152.780.514.424,72 | Doğrusal hiperdüzlem temel modeli |
 | **Polinomal Regresyon (2. Derece)** | [`Machine-Learning-Practices/car-price-prediction`](https://github.com/mali21ezgin/Machine-Learning-Practices/tree/main/car-price-prediction) | 480.538,71 | — | En İyi Derece: `2` |
 
