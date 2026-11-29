@@ -14,7 +14,7 @@ A Convolutional Neural Network (CNN) image classification pipeline built with **
 `Deep-Learning-Practices/fashion-mnist-cnn-classifier/`
 
 ### 🖼 Sample Dataset Visualization
-![Sample Dataset Images](./images/dataset_2.png)
+![Sample Dataset Images](./images/dataset.png)
 
 ### 💻 Terminal Output
 ```text
@@ -34,7 +34,7 @@ Test accuracy: 92.130%
 ```
 
 ### 📉 Training Loss Curve
-![Training Loss Curve](./images/training_loss_2.png)
+![Training Loss Curve](./images/training_loss.png)
 
 ### 📊 Comparison with Previous ANN / MLP Baseline
 Compared to the earlier three-layer MLP/ANN project in [`../fashion-mnist-ann-classifier`](../fashion-mnist-ann-classifier) (`784 -> 128 -> 64 -> 10` with `ReLU`, `Adam(lr=0.001)`, `10` epochs, `88.230%` test accuracy, and `avg_loss` decreasing from `0.517` to `0.238`), this CNN preserves 2D spatial structure via `Conv2d` and `MaxPool2d` layers and adds `Dropout(0.2)` before the final classification layer, reducing final training loss from `0.238` to `0.115` and improving test accuracy by `+3.900` percentage points (`88.230%` → `92.130%`).
@@ -62,7 +62,7 @@ Compared to the earlier three-layer MLP/ANN project in [`../fashion-mnist-ann-cl
 `Deep-Learning-Practices/fashion-mnist-cnn-classifier/`
 
 ### 🖼 Örnek Veri Görselleri
-![Örnek Veri Görselleri](./images/dataset_2.png)
+![Örnek Veri Görselleri](./images/dataset.png)
 
 ### 💻 Terminal Çıktısı
 ```text
@@ -82,7 +82,7 @@ Test accuracy: 92.130%
 ```
 
 ### 📉 Eğitim Kayıp Grafiği
-![Eğitim Kayıp Grafiği](./images/training_loss_2.png)
+![Eğitim Kayıp Grafiği](./images/training_loss.png)
 
 ### 📊 Önceki ANN / MLP Modeliyle Karşılaştırma
 [`../fashion-mnist-ann-classifier`](../fashion-mnist-ann-classifier) dizinindeki önceki üç katmanlı MLP/ANN modeline (`784 -> 128 -> 64 -> 10`, `ReLU`, `Adam(lr=0.001)`, `10` epoch, `%88.230` test doğruluğu ve `0.517`'den `0.238`'e inen `avg_loss`) kıyasla bu CNN modeli `Conv2d` ve `MaxPool2d` katmanlarıyla iki boyutlu uzamsal yapıyı korur ve çıkış katmanı öncesinde `Dropout(0.2)` kullanır; böylece 10. epoch kaybı `0.238`'den `0.115`'e iner ve test doğruluğu `+3.900` puan artarak `%92.130` seviyesine çıkar.
