@@ -63,8 +63,8 @@ Gerçek Fiyat Test RMSE: 284869.75
 | Model | Directory | Test RMSE (Real Price) | Test MSE (Real Price) | Notes |
 | :--- | :--- | :---: | :---: | :--- |
 | **PyTorch ANN (`ReLU` + Separate `StandardScaler`)** | `car-price-prediction/ann` | **284,869.75** | **81,150,771,200.00** | Final Train Loss (Scaled MSE): `~0.081`, Test Scaled MSE: `0.2345` |
-| **Multiple Linear Regression** | `Machine-Learning-Practices/car-price-prediction` | 390,871.48 | 152,780,514,424.72 | Linear hyperplane baseline |
-| **Polynomial Regression (Degree 2)** | `Machine-Learning-Practices/car-price-prediction` | 480,538.71 | — | Best Degree: `2` |
+| **Multiple Linear Regression** | [`Machine-Learning-Practices/car-price-prediction`](https://github.com/mali21ezgin/Machine-Learning-Practices/tree/main/car-price-prediction) | 390,871.48 | 152,780,514,424.72 | Linear hyperplane baseline |
+| **Polynomial Regression (Degree 2)** | [`Machine-Learning-Practices/car-price-prediction`](https://github.com/mali21ezgin/Machine-Learning-Practices/tree/main/car-price-prediction) | 480,538.71 | — | Best Degree: `2` |
 
 **Conclusion:** The PyTorch ANN achieved the lowest test error (`RMSE: 284,869.75`), outperforming both Multiple Linear Regression and Degree-2 Polynomial Regression by capturing non-linear interactions across vehicle attributes and brand features.
 
@@ -78,8 +78,6 @@ Bu proje, ikinci el araba satış fiyatlarını (`selling_price`) tahmin etmek a
 - **Veri Seti:** [Kaggle Car Details from Car Dekho Veri Seti](https://www.kaggle.com/datasets/akshaydattatraykhare/car-details-dataset)
 - **ANN Mimarisi:** `Linear(41, 64) -> ReLU -> Linear(64, 32) -> ReLU -> Linear(32, 1)`
 - **ANN Eğitim Ayarları:** `nn.MSELoss()`, `torch.optim.Adam(lr=0.001)`, `batch_size=64`, `epochs=250`
-
-
 
 ### Mühendislik Kararları ve Karşılaşılan Zorluklar
 1. **Yüksek Kardinalite ve Ezberleme (Overfitting) Önleme (`name` Özellik Mühendisliği):**
@@ -131,7 +129,7 @@ Gerçek Fiyat Test RMSE: 284869.75
 | Model | Dizin | Test RMSE (Gerçek Fiyat) | Test MSE (Gerçek Fiyat) | Notlar |
 | :--- | :--- | :---: | :---: | :--- |
 | **PyTorch ANN (`ReLU` + Ayrı `StandardScaler`)** | `car-price-prediction/ann` | **284.869,75** | **81.150.771.200,00** | Son Eğitim Kaybı (Ölçekli MSE): `~0.081`, Test Ölçekli MSE: `0.2345` |
-| **Çoklu Lineer Regresyon** | `Machine-Learning-Practices/car-price-prediction` |(Machine-Learning-Practices/car-price-prediction) 390.871,48 | 152.780.514.424,72 | Doğrusal hiperdüzlem temel modeli |
-| **Polinomal Regresyon (2. Derece)** | `Machine-Learning-Practices/car-price-prediction` |(Machine-Learning-Practices/car-price-prediction) 480.538,71 | — | En İyi Derece: `2` |
+| **Çoklu Lineer Regresyon** | [`Machine-Learning-Practices/car-price-prediction`](https://github.com/mali21ezgin/Machine-Learning-Practices/tree/main/car-price-prediction) | 390.871,48 | 152.780.514.424,72 | Doğrusal hiperdüzlem temel modeli |
+| **Polinomal Regresyon (2. Derece)** | [`Machine-Learning-Practices/car-price-prediction`](https://github.com/mali21ezgin/Machine-Learning-Practices/tree/main/car-price-prediction) | 480.538,71 | — | En İyi Derece: `2` |
 
 **Sonuç:** PyTorch ANN modeli (`RMSE: 284.869,75`), araç özellikleri ve marka değişkenleri arasındaki doğrusal olmayan ilişkileri daha iyi yakalayarak hem Çoklu Lineer Regresyondan hem de 2. derece Polinomal Regresyondan daha düşük hata oranına ulaşmıştır.
